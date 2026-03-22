@@ -1,0 +1,16 @@
+{
+  "name": "super-mario-game",
+  "version": "1.0.0",
+  "description": "Super Mario Bros style platformer game",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "npx http-server . -p 8080 -o",
+    "dev": "npx http-server . -p 8080 -o"
+  },
+  "keywords": ["game", "mario", "platformer", "phaser"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
